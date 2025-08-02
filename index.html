@@ -5,10 +5,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Password Generator</title>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="password-generator-styles.css" />
 </head>
 <body>
@@ -16,12 +13,7 @@
     <h1>Password Generator</h1>
 
     <div class="display-container">
-      <input
-        readonly
-        placeholder="Password"
-        class="display"
-        data-passwordDisplay
-      />
+      <input readonly placeholder="Password" class="display" data-passwordDisplay />
       <button data-copy aria-label="Copy password">
         <span data-copyMsg class="sr-only">Copied!</span>
         <img src="./assets/copy.svg" alt="copy" width="23" height="23" />
@@ -33,15 +25,7 @@
         <p>Password Length</p>
         <p data-lengthNumber>0</p>
       </div>
-      <input
-        type="range"
-        min="1"
-        max="20"
-        class="slider"
-        step="1"
-        data-lengthSlider
-        aria-label="Password length"
-      />
+      <input type="range" min="1" max="20" class="slider" step="1" data-lengthSlider aria-label="Password length" />
 
       <div>
         <input type="checkbox" id="uppercase" />

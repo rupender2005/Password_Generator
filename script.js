@@ -154,13 +154,13 @@ function shufflePassword(array) {
     }
     return array.join("");
 }  
-//initial call
+
 handleCheckBoxChange();
 calcStrength();
-setIndicator("#ccc"); // set initial color to grey
-passwordDisplay.value = ""; // clear the password display initially
-passwordLength = 15; // reset password length to default
-inputSlider.value = passwordLength; // update slider to reflect default length
-lengthDisplay.innerText = passwordLength; // update length display to reflect default length
-password = ""; // reset password to empty string
-passwordDisplay.value = ""; // clear the password display initially         
+setIndicator("#ccc"); 
+passwordDisplay.value = ""; 
+passwordLength = 15; 
+inputSlider.value = passwordLength; 
+lengthDisplay.innerText = passwordLength; 
+password = ""; 
+passwordDisplay.value = "";       
