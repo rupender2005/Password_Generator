@@ -16,10 +16,10 @@ This app helps you create strong and secure passwords with customizable options.
 - **Vanilla JavaScript** – Logic and DOM manipulation  
 
 ## 📸 Screenshots:
-*(Add screenshots here once you have them)*
+
 
 ## 🚀 Live Demo:
-👉 [GitHub Pages Link (if hosted)](https://github.com/rupender2005/Password_Generator)
+👉 (https://github.com/rupender2005/Password_Generator)
 
 ## 📂 How to Use:
 1. Clone this repository:
